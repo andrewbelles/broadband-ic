@@ -1,0 +1,25 @@
+# Cadence session files
+.cadence/
+logs*
+simulation/
+*.log
+*.cdslck
+*.cdslck.*
+.cds_extra.lib
+pvs/
+
+# Maestro: keep views and the final run's results; drop scratch
+**/maestro/results/maestro/*_deleted_*/
+**/maestro/results/maestro/.tmpADEDir_*/
+
+# Vivado
+rtl/vivado/*
+!rtl/vivado/.gitkeep
+!rtl/vivado/*.tcl
+*.jou
+*.str
+.Xil/
+
+# Python
+__pycache__/
+.ipynb_checkpoints/

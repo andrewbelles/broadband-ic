@@ -1,0 +1,4 @@
+INCLUDE $PDK_ROOT/cds.lib
+DEFINE design ./work/design
+DEFINE sim ./work/sim
+SOFTINCLUDE ./.cds_extra.lib

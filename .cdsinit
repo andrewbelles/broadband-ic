@@ -1,0 +1,6 @@
+envSetVal("asimenv.startup" "projectDir" 'string "./simulation")
+envSetVal("viva.graphFrame" "background" 'string "white")
+
+envSetVal("asimenv.plotting" "useDisplayDrf" 'boolean nil)
+envSetVal("viva.trace" "lineThickness" 'string "thick")
+
